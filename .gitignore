@@ -1,0 +1,5 @@
+# End of https://www.toptal.com/developers/gitignore/api/python  
+
+Project-1/Module-1/data/nyt.csv  
+Project-1/Module-1/data/yellow_tripdata_2024-01.parquet  
+Project-1/Module-1/nyc-tlc-data
